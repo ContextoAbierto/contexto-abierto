@@ -1,18 +1,21 @@
 {
   "espana": {
     "politica": [
-      "noticias/espana/politica/2026-11-28-pedro-s-nchez-sale-a-montar-en-bici-por-el-campo-con-bego-a-.html"
+      "noticias/espana/politica/2026-11-29-pedro-s-nchez-sale-a-montar-en-bici-por-el-campo-con-bego-a-.html"
     ],
     "economia": [
-      "noticias/espana/economia/2026-11-28-la-izquierda-cierra-la-campa-a-ilusionada-por-la-remontada-c.html"
+      "noticias/espana/economia/2026-11-29-espa-a-elige-entre-la-remontada-de-la-izquierda-o-unirse-a-l.html"
     ],
     "deportes": [
-      "noticias/espana/deportes/2026-11-28-un-triunfo-glorioso-.html"
+      "noticias/espana/deportes/2026-11-29-real-sociedad-sevilla-una-victoria-para-lamer-las-heridas-pr.html"
     ]
   },
   "internacional": {
     "economia": [
-      "noticias/internacional/economia/2026-11-28-argentina-s-bid-to-stop-falklands-oil-drilling-rejected.html"
+      "noticias/internacional/economia/2026-11-29-israeli-leadership-rivals-to-hold-critical-talks-to-break-el.html"
+    ],
+    "deportes": [
+      "noticias/internacional/deportes/2026-11-29-wizards-fire-head-coach-keefe-after-latest-blowout-loss.html"
     ]
   }
 }
