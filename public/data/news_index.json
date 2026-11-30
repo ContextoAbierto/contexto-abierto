@@ -1,18 +1,21 @@
 {
   "espana": {
     "politica": [
-      "noticias/espana/politica/2026-11-29-el-pp-gana-las-elecciones-y-suma-mayor-a-absoluta-con-vox-el.html"
+      "noticias/espana/politica/2026-11-30-el-pp-gana-las-elecciones-y-suma-mayor-a-absoluta-con-vox-el.html"
     ],
     "economia": [
-      "noticias/espana/economia/2026-11-29-espa-a-cambia-de-ciclo-feij-o-gana-y-podr-ser-presidente-con.html"
+      "noticias/espana/economia/2026-11-30-espa-a-cambia-de-ciclo-feij-o-gana-y-podr-ser-presidente-con.html"
     ],
     "deportes": [
-      "noticias/espana/deportes/2026-11-29-garc-a-plaza-el-equipo-siempre-va-con-la-mentalidad-de-ganar.html"
+      "noticias/espana/deportes/2026-11-30-vinicius-patata-caliente.html"
     ]
   },
   "internacional": {
     "economia": [
-      "noticias/internacional/economia/2026-11-29-israeli-leadership-rivals-discuss-differences-but-no-more-ta.html"
+      "noticias/internacional/economia/2026-11-30-watch-spain-s-far-right-celebrates-as-it-eyes-role-in-power-.html"
+    ],
+    "deportes": [
+      "noticias/internacional/deportes/2026-11-30-qb-watson-suffers-significant-leg-injury-in-closing-minutes-.html"
     ]
   }
 }
