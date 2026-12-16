@@ -1,18 +1,21 @@
 {
   "espana": {
     "politica": [
-      "noticias/espana/politica/2026-12-15-vox-advierte-de-que-no-entrar-a-un-gobierno-de-feij-o-si-es-.html"
+      "noticias/espana/politica/2026-12-16-la-audiencia-nacional-condena-a-12-a-os-de-c-rcel-al-exminis.html"
     ],
     "economia": [
-      "noticias/espana/economia/2026-12-15-vox-amenaza-a-feij-o-si-el-partido-popular-europeo-decide-la.html"
+      "noticias/espana/economia/2026-12-16-la-audiencia-nacional-condena-a-12-a-os-de-c-rcel-al-exminis.html"
     ],
     "deportes": [
-      "noticias/espana/deportes/2026-12-15-puado-niega-el-primer-regalo-de-navidad-a-la-afici-n-del-esp.html"
+      "noticias/espana/deportes/2026-12-16-el-real-madrid-viaja-a-china-para-cerrar-el-caso-mbapp-.html"
     ]
   },
   "internacional": {
     "economia": [
-      "noticias/internacional/economia/2026-12-15-putin-tells-g20-ukraine-war-is-not-an-invasion-as-burnham-ur.html"
+      "noticias/internacional/economia/2026-12-16-g20-exposes-rifts-between-trump-and-allies-on-russia.html"
+    ],
+    "deportes": [
+      "noticias/internacional/deportes/2026-12-16-cfp-status-of-texas-tech-qb-castellanos-in-question-after-co.html"
     ]
   }
 }
