@@ -1,18 +1,21 @@
 {
   "espana": {
     "politica": [
-      "noticias/espana/politica/2026-12-17-vox-confirma-su-asistencia-a-la-reuni-n-de-los-equipos-negoc.html"
+      "noticias/espana/politica/2026-12-17-la-polic-a-acude-a-la-sede-de-vox-a-por-correos-tras-pedir-l.html"
     ],
     "economia": [
-      "noticias/espana/economia/2026-12-17-la-fiscal-a-europea-pide-a-la-euroc-mara-levantar-la-inmunid.html"
+      "noticias/espana/economia/2026-12-17-la-fiscal-a-europea-entra-en-la-sede-de-vox-por-el-caso-de-l.html"
     ],
     "deportes": [
-      "noticias/espana/deportes/2026-12-17-una-puntuaci-n-para-el-libro-fantasy-de-los-r-cords.html"
+      "noticias/espana/deportes/2026-12-17-el-valencia-aprieta-por-tammy-abraham.html"
     ]
   },
   "internacional": {
     "economia": [
-      "noticias/internacional/economia/2026-12-17-four-un-peacekeepers-killed-by-israeli-artillery-in-southern.html"
+      "noticias/internacional/economia/2026-12-17-congress-to-vote-on-overriding-trump-after-he-vetoes-new-eps.html"
+    ],
+    "deportes": [
+      "noticias/internacional/deportes/2026-12-17-nuggets-trading-gordon-to-clippers-for-hachimura-jones-dunn.html"
     ]
   }
 }
