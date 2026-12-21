@@ -1,18 +1,21 @@
 {
   "espana": {
     "politica": [
-      "noticias/espana/politica/2026-12-21-el-gobierno-indultar-este-lunes-al-ex-fiscal-general-garc-a-.html"
+      "noticias/espana/politica/2026-12-21-el-gobierno-ve-razones-de-justicia-y-equidad-para-indultar-a.html"
     ],
     "economia": [
-      "noticias/espana/economia/2026-12-21-el-gobierno-indultar-este-lunes-al-ex-fiscal-general-del-est.html"
+      "noticias/espana/economia/2026-12-21-el-gobierno-indulta-al-ex-fiscal-general-y-afirma-que-actu-p.html"
     ],
     "deportes": [
-      "noticias/espana/deportes/2026-12-21-athletic-betis-un-broche-de-lujo-al-a-o-en-la-catedral-previ.html"
+      "noticias/espana/deportes/2026-12-21-zabiri-y-el-vac-o-de-su-entrenador-en-el-rennes-dej-de-jugar.html"
     ]
   },
   "internacional": {
     "economia": [
-      "noticias/internacional/economia/2026-12-21-fresh-strikes-on-putin-s-crimean-bridge-halt-rail-traffic-uk.html"
+      "noticias/internacional/economia/2026-12-21-china-threatens-measures-against-us-laws-to-restrict-ai-chip.html"
+    ],
+    "deportes": [
+      "noticias/internacional/deportes/2026-12-21-pass-rush-jahmyr-gibbs-buoy-lions-to-key-nfc-north-victory-o.html"
     ]
   }
 }
