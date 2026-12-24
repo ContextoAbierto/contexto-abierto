@@ -1,18 +1,21 @@
 {
   "espana": {
     "politica": [
-      "noticias/espana/politica/2026-12-24-felipe-vi-cita-a-los-partidos-el-28-y-29-de-diciembre-para-s.html"
+      "noticias/espana/politica/2026-12-24-el-rey-ante-su-primer-mensaje-de-navidad-con-un-gobierno-en-.html"
     ],
     "economia": [
-      "noticias/espana/economia/2026-12-24-felipe-vi-convoca-la-ronda-de-consultas-para-la-investidura-.html"
+      "noticias/espana/economia/2026-12-24-pp-y-vox-prometen-una-reforma-en-profundidad-del-congreso-y-.html"
     ],
     "deportes": [
-      "noticias/espana/deportes/2026-12-24-alineaciones-probables-para-la-jornada-18-en-laliga-ea-sport.html"
+      "noticias/espana/deportes/2026-12-24-el-atleti-felicita-la-navidad-con-un-mensaje-claro-para-los-.html"
     ]
   },
   "internacional": {
     "economia": [
-      "noticias/internacional/economia/2026-12-24-russian-strikes-kill-at-least-14-in-ukraine-as-christmas-cea.html"
+      "noticias/internacional/economia/2026-12-24-ukraine-and-european-allies-call-for-48-hour-truce-to-extend.html"
+    ],
+    "deportes": [
+      "noticias/internacional/deportes/2026-12-24-durant-sporting-kd19s-open-to-reconciliation-with-nike.html"
     ]
   }
 }
