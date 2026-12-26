@@ -1,18 +1,21 @@
 {
   "espana": {
     "politica": [
-      "noticias/espana/politica/2026-12-26-el-pp-manifiesta-plena-sinton-a-con-el-discurso-del-rey-comp.html"
+      "noticias/espana/politica/2026-12-26-pp-y-vox-alargan-los-plazos-para-su-pacto-program-tico-mient.html"
     ],
     "economia": [
-      "noticias/espana/economia/2026-12-26-el-pp-celebra-el-mensaje-del-rey-pero-obvia-lo-referente-a-l.html"
+      "noticias/espana/economia/2026-12-26-el-caso-montoro-espera-a-montoro-con-la-competencia-resuelta.html"
     ],
     "deportes": [
-      "noticias/espana/deportes/2026-12-26-el-f-tbol-tiene-un-problema-con-los-nacidos-en-diciembre.html"
+      "noticias/espana/deportes/2026-12-26-el-sevilla-muerde-desde-atr-s.html"
     ]
   },
   "internacional": {
     "economia": [
-      "noticias/internacional/economia/2026-12-26-russia-strikes-leave-much-of-kyiv-without-water-after-christ.html"
+      "noticias/internacional/economia/2026-12-26-russia-resumes-strikes-across-ukraine-after-ceasefire-ends.html"
+    ],
+    "deportes": [
+      "noticias/internacional/deportes/2026-12-26-bills-clear-path-to-no-1-seed-with-thrilling-win-over-bronco.html"
     ]
   }
 }
