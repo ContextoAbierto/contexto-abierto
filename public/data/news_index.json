@@ -1,18 +1,21 @@
 {
   "espana": {
     "politica": [
-      "noticias/espana/politica/2026-12-31-cuba-mantiene-abierto-un-canal-habitual-de-conversaciones-co.html"
+      "noticias/espana/politica/2026-12-31-convulso-2026-en-espa-a-con-cambio-pol-tico-tras-la-victoria.html"
     ],
     "economia": [
-      "noticias/espana/economia/2026-12-31-el-supremo-tumba-el-ltimo-intento-de-manos-limpias-para-impu.html"
+      "noticias/espana/economia/2026-12-31-el-psoe-acudir-a-la-ronda-de-feij-o-mientras-bng-y-erc-se-de.html"
     ],
     "deportes": [
-      "noticias/espana/deportes/2026-12-31-el-2026-en-clave-rayista-el-viaje-inolvidable-a-leipzig-un-e.html"
+      "noticias/espana/deportes/2026-12-31-lu-s-castro-tenemos-que-tener-el-100-de-nuestro-coraz-n-ante.html"
     ]
   },
   "internacional": {
     "economia": [
-      "noticias/internacional/economia/2026-12-31-second-48-hour-ceasefire-between-ukraine-and-russia-takes-ef.html"
+      "noticias/internacional/economia/2026-12-31-at-least-31-dead-and-dozens-missing-after-avalanche-buries-k.html"
+    ],
+    "deportes": [
+      "noticias/internacional/deportes/2026-12-31-connelly-breaking-down-how-utah-won-the-fiesta-bowl.html"
     ]
   }
 }
