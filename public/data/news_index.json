@@ -1,18 +1,21 @@
 {
   "espana": {
     "politica": [
-      "noticias/espana/politica/2026-12-31-feij-o-iniciar-la-ronda-de-contactos-con-los-grupos-parlamen.html"
+      "noticias/espana/politica/2027-01-01-feij-o-iniciar-la-ronda-de-contactos-con-los-grupos-parlamen.html"
     ],
     "economia": [
-      "noticias/espana/economia/2026-12-31-el-psoe-acudir-a-la-ronda-de-feij-o-mientras-bng-y-erc-se-de.html"
+      "noticias/espana/economia/2027-01-01-de-la-hegemon-a-territorial-a-la-moncloa-el-a-o-en-que-las-d.html"
     ],
     "deportes": [
-      "noticias/espana/deportes/2026-12-31-jos-alberto-thiago-tiene-mucho-nivel-y-lo-va-a-demostrar-en-.html"
+      "noticias/espana/deportes/2027-01-01-jos-alberto-thiago-tiene-mucho-nivel-y-lo-va-a-demostrar-en-.html"
     ]
   },
   "internacional": {
     "economia": [
-      "noticias/internacional/economia/2026-12-31--the-toughest-year-for-cubans-bbc-reports-from-havana.html"
+      "noticias/internacional/economia/2027-01-01-at-least-60-dead-after-avalanche-buries-kashmir-village.html"
+    ],
+    "deportes": [
+      "noticias/internacional/deportes/2027-01-01-bengals-pull-off-ot-heist-against-ravens-to-clinch-afc-north.html"
     ]
   }
 }
